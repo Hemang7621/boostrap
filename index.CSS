@@ -1,0 +1,182 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.navbar{
+    background-color: transparent;
+    padding: 20px 60px;
+}
+.navbar-brand{
+    font-family: cursive;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-nav{
+    margin: 0 15px;
+    justify-content: space-around;
+}
+.hero-section{
+    background-image:url(baground1.mag.jpg);
+    height: 1000px;
+}
+
+/* card box */
+.row{
+    display: flex;
+    justify-content: center;
+}
+.main-card{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+    
+}
+
+.card-box{
+    height: 200px;
+    width: 500px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(34, 40, 49);
+    color: white;
+}
+
+.offer-imag{
+    border-radius: 50px;
+    margin-right: 50px;
+    
+}
+
+.offer-imag img{
+    height: 150px;
+    
+    
+}
+
+.order-btn{
+    background-color: gold;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* our menue */
+.our h1{
+    display: flex;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+}
+
+
+
+
+.menu{
+    display: flex;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.card img{
+    height: 300px;
+    width: 300px;
+    display: flex;
+}
+
+
+.card-body {
+    background-color: rgb(34, 40, 49);
+}
+.card-body p{
+    color: white;
+}
+.card-body h5{
+    color: white;
+}
+
+/* card-body */
+
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    background-color:rgb(34, 40, 49) ;
+    color: white;
+    height: 900px;
+    /* flex-direction: row;
+    gap: 50px;
+    margin-top: 70px;
+    color: black; */
+    
+}
+
+.about-text p{
+    margin-top: 150px;
+    font-family: Georgia, serif;
+}
+
+.about img{
+    width: 445px;
+    height: 667px;
+ margin-left: 50px;
+
+}
+.button{
+    margin-bottom: 500px;
+}
+
+/* abcd */
+.abcd{
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    height: 450px;
+    justify-content: center;
+    font-size: large;
+    margin-left: 300px;
+    
+}
+.abcd button{
+    width: 150px;
+    background-color: orange;
+}
+.body{
+    height: 500px;
+    border: 2px solid black;
+    background-color:rgb(34, 40, 49)  ;
+    color: white;
+    
+}
+
+.line{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+}
+.ab{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* footer */
+
+.tebal{
+    display: flex;
+    gap: 25px;
+}
+.map{
+    margin-top: 50px;
+}
+
+
